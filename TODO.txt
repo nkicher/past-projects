@@ -1,0 +1,26 @@
+
+[X] if the values being inserted were not blank before, popup a confirm asking if they want to override 
+[X] add another button (no dialog, just confirm), that clears out both fields, if its alread blank say there is no data to remove
+[X] make inline sql textbox show like that on all projects (especially CreateHeat)
+[X] Create slideshow
+[X] Make slideshow appear in scrollspy
+---------------------------------------
+[ ] Search for all TODOs
+
+[X] fix img preview tab color
+[X] Implement COPY button on code dialogs
+[X] Fix toast on copy ActionID
+[ ] get User Audit log working
+[ ] get User creating new project working
+
+[X] create div squares at the top of each card on search page that when hovered changes the image preview
+[ ] On each scrollspy make invisible anchors at each section so i can pass a link like this to a teammate:
+    - http://127.0.0.1:5500/index.html#
+    - semi complete already
+[ ] Summary Panel
+[ ] Fix Final Result Section
+[X] Implement the search filter
+[ ] Implement hit highlighter
+[ ] Refactor project PL/SQL
+[ ] Re-layout search page
+

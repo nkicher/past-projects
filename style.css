@@ -1,0 +1,666 @@
+
+:root {
+    --primary-color: white;
+    --secondary-color: #c7c7c7;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f5f5f5;
+    /* border: 1px solid red; */
+    height: calc(100vh - 20px);
+}
+
+header {
+    background: #333;
+    /* border:1px solid red; */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 58px;
+    height: 42px;
+    display: flex;
+    gap: 10px;
+    z-index: 999;
+}
+
+main {
+    display: flex;
+    align-items: top;
+    justify-content: center;
+    padding: 0px; margin: 0;
+    gap: 10px;
+    /* padding: 20px 0px; */
+    width: fit-content;
+    padding-top: 63px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#cards {
+    display: flex;
+    justify-content: center;
+    min-width: 100%;
+}
+
+.card {
+    background-color: var(--primary-color);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-radius: 8px;
+    /* overflow: hidden; */
+    text-align: center;
+    transition: transform 0.2s;
+    width: 420px; 
+    width: 502px; 
+    /* flex-basis: calc(100% / 4.5 );     */
+    margin: 0px;
+    font-size: 14px;
+    border: 1px solid silver;
+    height: calc(100vh - 100px) !important;
+    overflow-y: auto;
+}
+
+.card:hover {
+  /* transform: translateY(-5px);*/
+  /* box-shadow: 0 8px 16px rgba(0,0,0,0.3);  */
+  cursor: pointer;
+  /* border: 2px solid blue; */
+  background-color: #f3eae2;
+  background-color: #eeecea;
+  background-color: #f3f3e2;
+}
+
+.card-header {
+    justify-content: flex-end; 
+    /* background-color: var(--primary-color); */
+    padding: 0px 10px;
+    text-align: right;
+    display: flex;
+    gap: 0px;
+}
+/*
+.card-demon, .card-requi {
+    font-family: 'Courier New', Courier, monospace;
+    font-family: 'Roboto';
+    font-size: 13px;
+    color: rgb(17, 17, 17);
+}
+*/
+
+
+.req-table td {
+    font-family: 'Courier New', Courier, monospace;
+    font-family: 'Roboto';
+    font-size: 13px;
+}
+
+.req-table td:first-child {
+    padding-right: 6px;
+}
+
+.blue-table {
+    border-collapse: collapse;
+}
+
+.blue-table td, .blue-table th {
+    border: 1px solid silver;
+    padding: 2px 5px;
+}
+
+.blue-table th {
+    background-color: #BDD6EE;
+}
+
+
+.card-demon {
+    /* text-align: left; */
+    /* background-color: silver; */
+}
+
+.card-requi {
+    font-family: 'Roboto' !important;
+}
+
+
+.card-details {
+    padding: 15px 15px;
+    text-align: left;
+    font-family: 'Roboto' !important;
+    font-size: 13px;
+    color: rgb(17, 17, 17);
+}
+
+.pbi {
+    line-height: 42px;
+    font-size: 14px;
+    height: 24px;
+    padding: 0px;
+    font-weight: bold;
+    padding-left: 10px;
+    color:#a0a0a0;
+    flex-grow: 1;
+    text-align: center;
+    display: none;
+}
+
+.title {
+    line-height: 42px;
+    font-size: 20px;
+    height: 24px;
+    padding: 0px;
+    font-weight: bold;
+    padding-left: 10px;
+    color:#a0a0a0;
+}
+
+.title:hover {
+    cursor: pointer;
+}
+
+#search {
+    height: 30px !important;
+    width: 240px;
+    padding: 10px;
+    background-color: silver;
+
+    padding-right: 30px; 
+}
+
+#clearButton {
+    background: none;
+    border: none;
+    font-size: 1.2em;
+    cursor: pointer;
+    color: #888;
+}
+
+.nucor {
+    color: #056433;
+    font-weight: bold;
+}
+
+.ati {
+    color: #0073A7;
+     font-weight: bold;
+}
+
+.topLeftRadius {
+    border-top-left-radius: 4px;
+}
+
+.topRightRadius {
+    border-top-right-radius: 4px;
+}
+
+.idxBall {
+    /* background-color: #C7C7C7; */
+    background-color: #b1b1b1;
+    color: #333;
+    color: #00467F;
+    width: 20px;
+    height: 18px;
+    line-height: 18px;
+    text-align: center;
+    /* border-radius: 3px; */
+    font-size: 11px;
+    border-top: 1px solid rgb(182, 182, 182);
+}
+
+.idxBallActive {
+    /* background-color: #AAA; */
+    background-color: #C7C7C7;
+}
+
+
+.idxBall:hover {
+    cursor: pointer;
+}
+
+
+.header-buttons {
+    justify-content: flex-end;
+    width: 100px;
+    margin: 5px 0;
+    background-color: #C0C0C0;;
+}
+
+.header-buttons:hover {
+    cursor: pointer;
+}
+
+#scrollSpyMain {
+    padding-top: 42px;
+    display: none;
+}
+
+.ssMenu {
+    text-align: left;
+    padding-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    /* border: 1px solid red; */
+    width: fit-content;
+}
+
+.menuItem {
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    padding: 9px 10px;
+    /* padding-right: 30px; */
+    width: 330px;
+    font-family: Roboto;
+    font-size:13px;
+    /* font-family: 'Segoe UI'; */
+}
+
+.menuItem:hover {
+    background-color: #DBDBDB;
+    cursor: pointer;
+}
+
+.menuPage {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    /* padding-bottom: 100px; */
+    /* border: 1px solid red; */
+}
+
+.lastPage {
+    min-height: calc(100vh - 20px);
+    /* border: 1px solid red; */
+}
+
+.active {
+    font-weight: bold;
+}
+
+a.nav {
+  color: inherit; /* or specify a color like #000000; */
+  text-decoration: none;
+}
+
+.sectionHead {
+    border-radius: 3px;
+    background-color: #DBDBDB;
+    padding: 10px;
+    margin-bottom: 10px;;
+    font-size: 14px;
+}
+
+.step {
+    line-height: 20px;
+    padding: 10px;
+   
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 14px;
+    color: rgb(31, 31, 31);
+}
+
+.stepLabel {
+    background-color: #D61620;
+    background-color: #bb3037;
+    color: white;
+    padding: 2px;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin-right: 5px;
+    border-top-right-radius: 25%;
+    border-bottom-right-radius: 25%;
+    border-bottom-left-radius: 25%;
+    border-top-left-radius: 25%;
+    font-size: 12px;
+
+    font-weight: 400;
+}
+
+ul li, ol li {
+    margin-left: 70px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 14px;
+}
+
+ol {
+    counter-reset: my-counter; /* Initializes the counter for the ordered list */
+    list-style-type: none; /* Removes the default numbers */
+}
+
+li {
+    counter-increment: my-counter; /* Increments the counter for each list item */
+}
+
+li::before {
+    content: counter(my-counter) ""; /* Displays the counter value followed by a period and space */
+    font-size: 10px; /* Adjust this value to resize the numbers */
+     /* Optional: make the numbers bold */
+    background-color: #555555;
+    color: white; /* Optional: change the color of the numbers */
+    margin-right: 9px; /* Optional: add some space between the number and the list item text */
+    border-radius: 50%;
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    line-height: 14px;
+    text-align: center;
+    position: relative; /* Make the element movable */
+    top: -2px; /* Move it up 3 pixels */
+}
+
+p {
+    font-weight: normal;
+    padding-left: 70px;
+    padding-bottom: 7px;
+
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 14px;
+}
+
+.no-wrap {
+    white-space: nowrap;
+}
+
+.tbl-nowrap td, .tbl-nowrap th {
+    white-space: nowrap;
+
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 13px;
+
+}
+
+.tbl-nowrap {
+    margin-left:23px;
+}
+
+.top-border {
+    border-top: 1px solid #D6D6D6;
+}
+
+.right-menu-letter {
+    width: 20px;
+    display: inline-block;
+    /* border: 1px solid red; */
+    text-align: right;
+    margin-right: 8px;
+    font-family: monospace;
+}
+
+.right-menu-number {
+    /* width:100%; */
+    text-align: right;
+    display: inline-block;
+    text-align: right;
+    /* margin-left: 8px; */
+    margin-right: 8px;
+    font-family: monospace;
+    float: right;
+}
+
+#grandTotalStepCount {
+    line-height: 42px;
+    color: silver;
+    font-family: monospace;
+    font-size: 20px;
+    width: 136px;
+    text-align: right;
+}
+
+.subHeading {
+    font-family: sans-serif;
+    padding: 5px 14px;
+    font-size: 14px
+}
+
+@keyframes blink-background {
+  0% {
+    background-color: #DE4048; /* Starting color (e.g., red) */
+  }
+  50% {
+    background-color: white; 
+  }
+  100% {
+    background-color: #DE4048; 
+  }
+}
+
+.blinking-element {
+  animation: blink-background 1.5s linear infinite; /* Apply the animation */
+
+  color: #444; 
+  background-color: #DE4048
+}
+
+.note {
+    font:13px Inter; 
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-right: 50px; 
+    /* padding-left:68px;  */
+    padding-left: 10px; 
+    margin-left:68px; 
+    padding-top: 7px; 
+    padding-bottom: 7px; 
+    display: inline-block;
+    /* background-color: rgb(248, 248, 106); */
+    background-color: rgb(241, 230, 182);
+    width: 75%;
+    border-radius:5px;
+
+    border-left: 5px solid #b9b28f;
+}
+
+.warn {
+    background-color:#F4B7F4;
+    border-left: 5px solid #b98cb9;
+}
+
+.plsql {
+    padding: 15px;
+    border: 1px solid rgb(207, 207, 207);
+    border-radius: 5px;
+    background-color: #F0F1B6;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+.plsql:hover {
+    cursor: pointer;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+
+
+
+
+
+dialog {
+    height: 80vh;
+    width: 1400px !important;
+    inset: 0; /* Sets top, right, bottom, left to 0 */
+    margin: auto; /* Centers the element within the space */
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    padding: 2em;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+.dialog-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+/* Optional: To prevent layout shift when the scrollbar disappears */
+body {
+  scrollbar-gutter: stable;
+}
+
+.dialogCode {
+    flex-grow: 1;
+    margin-top: 10px;
+    padding: 10px;
+    font-family: monospace;
+    background-color: #1F1F1F;
+    color: #eee;
+}
+
+textarea {
+    font-size: 13px;
+}
+
+textarea::selection {
+  background-color: #656651; /* Yellow highlight background */
+  /* color: #333333; Dark gray text color */
+}
+
+/* For Firefox compatibility */
+textarea::-moz-selection {
+  background-color: #3A3D41;
+  /* color: #333333; */
+}
+
+.sql {
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(97, 0, 97);
+    /* font-size: 11px; */
+}
+
+mark {
+  background-color: yellow;
+  color: black;
+  padding: 0;
+}
+
+.preview-images {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    height: 390px;
+    /* background-color: #C7C7C7; */
+    background-color: #C7C7C7;
+    align-items: center; /* Vertically Center */
+    justify-content: center; /* Horizontally Center */
+}
+
+.prv-img {
+    max-width:100%; 
+    display: block; 
+    margin: 0 auto; 
+    margin-top: 10px;
+}
+
+#my-dialog {
+    /* transform: scale(0.0);
+    animation: grow 30ms ease-in-out forwards; */
+}
+
+@keyframes grow {
+    to {
+        transform: scale(1);
+    }
+}
+
+.bold {
+    font-weight: bold;
+    color: #333;
+}
+
+.copyBtn {
+    height: 28px;
+    padding: 0px 10px;
+    margin-right: 20px;
+}
+
+.copyBtn:hover {
+    cursor: pointer;
+}
+
+.notice {
+    margin-top: 20px;
+    background-color: rgb(255, 150, 150);
+    padding: 30px 20px;
+    border-radius: 3px;
+    border-left: 6px solid rgb(189, 112, 112);
+}
+
+.mvf {
+    display: inline;
+    background-color: rgb(255, 150, 150);
+    color: black;
+    padding: 5px;
+    height: 20px;
+    line-height: 20px !important;
+    align-items: center; 
+    border-radius: 3px
+}
+
+.inline-code {
+    width: 95%; 
+    height: 75px; 
+    overflow: hidden; 
+    resize: none; 
+    border:1px solid #D6D6D6;
+
+    /* background-color: #1F1F1F;
+    color: #EEE; */
+}
+
+.inline-code::selection {
+  background-color: #ddd;
+
+}
+
+.inline-code:focus {
+    outline: none;
+    border: 1px solid #b8b8b8; /* Blue border on focus */
+}
+
+button:hover {
+    cursor: pointer !important
+}
+
+#image-preloader-container {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.left {
+    text-align: left;
+}
+
+.right {
+    width: 275px;
+    text-align: right;
+}

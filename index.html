@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Past Projects</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+
+    <!-- Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Open Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="toast.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div id="toast-container2"></div>
+    <header>
+        <div class="title" id="title">Past Projects</div>
+        <div class="pbi" id="pbi"></div>
+        <div id='searchArea' style="display: flex; align-items: center; justify-content: center;">
+            <!-- <input id="search" type="text" > -->
+
+            <div style="position: relative; display: inline-block">
+                <input type="text" id="search" placeholder="Search here...">
+                <button id="clearButton" style="position: absolute; right: 5px; top: 50%; transform: translateY(-50%); display: none;">&times;</button>
+            </div>
+
+        </div>
+        <div id='subDesc' style="line-height: 42px; color: silver; font-size:14px">Click a card below to open its scrollspy</div>
+        <!-- <div id="projCount" class="title" style="font-size: 14px; padding-left: 0px; color: #4d4d4d"></div> -->
+        <div style="display: flex; justify-content: flex-end; gap: 5px; padding-right: 10px">
+            <!-- <button class="header-buttons">GUI<br>Glossary</button>
+            <button class="header-buttons">GUI<br>Gotchas</button>
+            <button class="header-buttons">How<br>Tos</button>
+            <button class="header-buttons">Tips &<br>Tricks</button> -->
+            <div id="grandTotalStepCount"></div>
+        </div>
+    </header>
+
+    <main id="cards"></main>
+    <div id="scrollSpyMain"></div>
+
+    <!-- Hidden container for preloaded images -->
+    <div id="image-preloader-container"></div>
+
+    <script src="toast.js"                           defer></script>
+    <script src="scrollspy.min.js"                   defer></script>
+    <script src="scroll.js"                          defer></script>
+    <script src="projects.js"                        defer></script>
+    <script src="projects/99-laravel.js"             defer></script>
+    <script src="projects/z-next.js"                 defer></script>
+    <script src="main.js"                            defer></script>
+
+</body>
+</html>
